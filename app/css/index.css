@@ -1,0 +1,10 @@
+body {
+    background-image: url('../assets/start.jpg'); /* הנתיב של התמונה */
+    background-size: cover;     /* מכסה את כל המסך */
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+    /* margin: 0;
+    padding: 0; */
+}

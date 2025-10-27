@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ברוכים הבאים</title>
+  <link rel="stylesheet" href="app/css/welcome.css">
+</head>
+<body>
+  <div id="welcome-screen">
+    <div id="welcome-text">🎮 ברוכים הבאים למשחק מנקלה 🎮</div>
+    <button id="start-game-btn">התחל משחק</button>
+  </div>
+
+  <script>
+    const startBtn = document.getElementById("start-game-btn");
+    startBtn.addEventListener("click", () => {
+      window.location.href = "index.html"; // מעבר לדף ההתחלה של המשחק
+    });
+  </script>
+  
+</body>
+</html>
